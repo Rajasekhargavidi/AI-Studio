@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useCallback, useState } from "react";
 import { useDropzone } from "react-dropzone";
 import { motion, AnimatePresence } from "framer-motion";
@@ -74,7 +74,7 @@ export default function PhotoUpload({ onUploaded, serverPath }: Props) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            {...getRootProps()}
+            {...(getRootProps() as any)}
             className={`flex flex-col items-center justify-center w-48 h-48 rounded-2xl border-2 border-dashed
               cursor-pointer transition-all select-none
               ${isDragActive
@@ -104,3 +104,4 @@ export default function PhotoUpload({ onUploaded, serverPath }: Props) {
     </div>
   );
 }
+
