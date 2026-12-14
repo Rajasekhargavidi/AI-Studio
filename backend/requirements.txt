@@ -1,0 +1,20 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+aiofiles==23.2.1
+Pillow==10.3.0
+numpy==1.26.4
+ffmpeg-python==0.2.0
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+httpx==0.25.2
+
+# Voice cloning — install separately after CUDA is confirmed:
+#   pip install TTS   # Coqui XTTS-v2 (non-commercial)
+#   OR
+#   pip install f5-tts  # MIT license (preferred for promotional use)
+
+# Lipsync — cloned separately:
+#   git clone https://github.com/OpenTalker/SadTalker models/SadTalker
+#   pip install -r models/SadTalker/requirements.txt
